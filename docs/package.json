@@ -14,5 +14,12 @@
     "@gesslar/starlight-class-browser": "file:..",
     "astro": "^7.4.12",
     "sharp": "^0.35.5"
+  },
+  "overrides": {
+    "svgo": {
+      "css-what": "^8.1.0",
+      "css-select": "^7.0.0",
+      "domutils": "^4.1.2"
+    }
   }
 }
